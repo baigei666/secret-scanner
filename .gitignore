@@ -1,5 +1,6 @@
 # 报告与暂存（可能含敏感信息，绝不提交）
 _stage/
+_recovery-backup/
 *.log
 scan-report*.json
 scan-report*.txt
