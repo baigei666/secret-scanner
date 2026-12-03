@@ -1,0 +1,38 @@
+# 报告与暂存（可能含敏感信息，绝不提交）
+_stage/
+*.log
+scan-report*.json
+scan-report*.txt
+
+# 密钥与凭据
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+credentials.json
+service-account*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node（若后续加前端）
+node_modules/
+dist/
+build/
+
+# IDE / 系统
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
